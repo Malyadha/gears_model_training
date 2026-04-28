@@ -1,0 +1,55 @@
+# Virtual environments
+.venv/
+venv/
+.env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+*.swp
+*~
+
+# Pretrained & exported weights (download separately)
+*.pt
+*.pth
+*.onnx
+*.engine
+*.torchscript
+
+# Dataset payloads — keep dataset.yaml and directory stubs (.gitkeep)
+data/**/*.jpg
+data/**/*.jpeg
+data/**/*.png
+data/**/*.webp
+data/**/*.bmp
+data/**/*.tif
+data/**/*.tiff
+data/**/labels/**/*.txt
+data/**/*.cache
+
+# Training run artifacts (Ultralytics output under runs/)
+runs/**/*.csv
+runs/**/*.yaml
+runs/**/*.yml
+runs/**/*.png
+runs/**/*.jpg
+runs/**/*.jpeg
+runs/**/*.webp
+runs/**/*.svg
+runs/**/*.html
+runs/**/*.json
+runs/**/*.cache

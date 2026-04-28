@@ -1,0 +1,7 @@
+# Pin NumPy 1.26 — NumPy 2.x often breaks torch/matplotlib until everything is rebuilt
+numpy==1.26.4
+tqdm>=4.66.0
+matplotlib>=3.7.0
+ultralytics>=8.3.0
+pyyaml>=6.0.0
+pytest>=8.0.0
